@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blog Coming Soon | DesertScope</title>
+<meta name="description" content="The DesertScope travel blog is coming soon. Discover upcoming Dubai desert safari guides, Arabian culture and adventure stories.">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #fff9f1;
+  color: #172b45;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header {
+  height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff9f1;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #c96a2b;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #c96a2b;
+}
+
+.banner {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+
+  background:
+    linear-gradient(rgba(17,32,48,.72),rgba(17,32,48,.72)),
+    url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=2000')
+    center/cover no-repeat;
+}
+
+.content {
+  max-width: 750px;
+}
+
+.eyebrow {
+  color: #e5b66b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 28px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(43px, 7vw, 76px);
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+h1 em {
+  color: #e5b66b;
+}
+
+.description {
+  max-width: 600px;
+  margin: 25px auto 35px;
+  color: #e8e4dd;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.coming-soon {
+  display: inline-block;
+  padding: 13px 24px;
+  border: 1px solid #e5b66b;
+  color: #e5b66b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.home-button {
+  display: inline-block;
+  margin-top: 30px;
+  background: #c96a2b;
+  color: white;
+  padding: 15px 25px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.home-button:hover {
+  background: #a9501e;
+  transform: translateY(-3px);
+}
+
+.footer {
+  background: #101f31;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.footer p {
+  color: #aab5c0;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+.footer a {
+  color: #e5b66b;
+}
+
+@media(max-width:600px) {
+  .header {
+    height: auto;
+    padding: 20px 6%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  nav {
+    width: 100%;
+    gap: 25px;
+  }
+
+  .banner {
+    min-height: 570px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">
+    Desert<span>Scope</span>
+  </a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <div class="content">
+
+    <p class="eyebrow">THE DESERTSCOPE JOURNAL</p>
+
+    <h1>
+      Our Blog Is<br>
+      <em>Coming Soon.</em>
+    </h1>
+
+    <p class="description">
+      Something worth exploring is on the way. We're preparing
+      informative travel guides, Dubai desert safari stories,
+      adventure inspiration and insights into Arabian culture.
+      Our journal will be available soon.
+    </p>
+
+    <span class="coming-soon">COMING SOON</span>
+
+    <br>
+
+    <a href="index.html" class="home-button">
+      Back to Homepage ↗
+    </a>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <a href="index.html">DesertScope</a>
+  <p>Explore · Experience · Discover</p>
+  <p>© 2026 DesertScope. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
